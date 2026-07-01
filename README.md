@@ -47,7 +47,7 @@ The system continuously monitors the current time using the RTC. During night ho
 
 ## Author
 
-**Sandhyarani Suryawanshi**
+**Shravani Kalkote**
 
 BE – Electronics & Telecommunication Engineering
 
